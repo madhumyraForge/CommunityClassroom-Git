@@ -1,0 +1,3 @@
+I am learning new topics in Python
+To store the python topics i have created git repository
+
