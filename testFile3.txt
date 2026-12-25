@@ -1,0 +1,2 @@
+We are just focusing on branches in git.
+When we are working new feature or other feature instead of commiting the new branch we will be used to store the new branch and resolve the issues.
